@@ -46,7 +46,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "ms_features",
-            "version": "1.0.0",
+            "version": "1.0.2",
             "Package": {
                 "providesPackages": {}
             }
