@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-features",
     "type": "typo3-cms-extension",
-    "description": "Features plugin for TYPO3 CMS",
+    "description": "Features - Features plugin for TYPO3 CMS",
     "keywords": [
         "TYPO3",
         "features"
@@ -45,7 +45,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_features"
+            "extension-key": "ms_features",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "suggest": {
